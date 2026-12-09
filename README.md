@@ -1,7 +1,6 @@
 ## Hello there!, I’m Hridhaan 
 
-I’m a high school student who enjoys building things and figuring stuff out along the way.  
-Most of my work is around **tech, research, engineering, and curiosity**.
+I’m a high school student deeply interested in Cybersecurity and I am someone who enjoys hacking things and Most of my work is around **Cybersecurity and Engineering**.
 
 
 ### What I’m usually working on
@@ -51,16 +50,11 @@ I contribute to open-source projects that support student builders around the wo
 
 ```
 
-
-
-
 If you’re curious about what I’m building right now,  
 You can get more context about me on my website.
 : www.hridhaan.me
 
 You can mail me at
 hi@Hridhaan.me
-
-
 
 Thanks for stopping by :)
