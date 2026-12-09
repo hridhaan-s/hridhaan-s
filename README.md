@@ -1,6 +1,6 @@
 ## Hello there!, I’m Hridhaan 
 
-I’m a high school student deeply interested in Cybersecurity and I am someone who enjoys hacking things and Most of my work is around **Cybersecurity and Engineering**.
+I’m a high school student deeply interested in Cybersecurity and I am someone who enjoys hacking things and Most of my work is around **Cybersecurity Research and Engineering**.
 
 
 ### What I’m usually working on
